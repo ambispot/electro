@@ -56,11 +56,12 @@ strong{font-weight:500;color:var(--paper)}
 .corner.tl{left:-9px;top:-9px}.corner.tr{right:-9px;top:-9px;rotate:90deg}.corner.br{right:-9px;bottom:-9px;rotate:180deg}.corner.bl{left:-9px;bottom:-9px;rotate:270deg}
 .promo-play{position:relative;width:100%;height:100%;display:grid;align-content:center;justify-items:center;gap:14px;color:var(--paper);text-align:center;text-shadow:0 1px 3px #000c,0 0 18px #000}
 .promo-play:disabled{cursor:default}
-.promo-key{width:84px;height:84px;display:grid;place-items:center;color:var(--ink);background:url(../media/ui/key.webp) center/100% 100%;filter:drop-shadow(0 6px 18px #000a);transition:scale .2s var(--ease)}
+.promo-key{width:72px;height:72px;display:grid;place-items:center;color:var(--ink);background:url(../media/ui/key.webp) center/100% 100%;filter:drop-shadow(0 6px 18px #000a);transition:scale .2s var(--ease)}
 .promo-play:hover .promo-key{scale:1.08}
 .promo-play:disabled .promo-key{opacity:.82}
 .promo-play b{display:block;font:500 24px/1.2 var(--head);text-transform:uppercase}
 .promo-play small{font-size:15px}
+.promo-play:not(:disabled) .promo-text{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
 .promo iframe,.promo>video{position:relative;z-index:2;border:0;width:100%;height:100%;object-fit:contain;background:#000}
 .promo-bar{position:absolute;right:0;top:calc(100% + 10px);display:flex;flex-wrap:wrap;justify-content:flex-end;gap:4px 18px}
 .hero.playing .promo-play,.hero.playing .corner{display:none}
@@ -377,7 +378,8 @@ dialog::backdrop{background:#050603f2}
   body{font-size:16.5px}
   .hero h1 img{height:92px}
   .hero-sub{font-size:18px}
-  .promo-key{width:60px;height:60px}
+  .promo-key{width:42px;height:42px}
+  .promo-key svg{width:20px;height:20px}
   .promo-play b{font-size:20px}
   .gets{width:100%;flex-direction:column;align-items:stretch;gap:24px;margin-top:32px}
   .get{justify-content:center}.get-main{order:-1}
