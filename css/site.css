@@ -1,10 +1,10 @@
-/* Журнал розробника. Вигляд за інтерфейсом гри: паперова смуга вибору, клавіші, металеві панелі. */
+/* Журнал розробки. Вигляд за інтерфейсом гри: паперова смуга вибору, клавіші, металеві панелі. */
 :root{
   --ground:#0a0b07; --panel:#0f110d; --cell:#0b0d0b; --line:#23302b; --band:#13211b;
   --paper:#ecebe0; --text:#d2d0c4; --muted:#9c9a8d; --ink:#1a1a15; --orange:#e09232; --rust:#7f3a1d; --green:#6f9d49; --blood:#6d1f18;
   --head:"Oswald","Arial Narrow","Roboto Condensed",sans-serif; --body:"Rubik","Segoe UI",system-ui,sans-serif;
   --studio:#2a2a2a; /* однотонне тло всіх рендерів, у тон стіні й підлозі */
-  --post:clamp(56px,8vw,104px); --bar:64px; --side:232px; --gap:clamp(20px,4vw,64px); --wide:1180px; --ease:cubic-bezier(.2,.7,.2,1);
+  --post:clamp(56px,8vw,104px); --bar:64px; --edge:clamp(14px,2.4vw,34px); --side:232px; --gap:clamp(20px,4vw,64px); --wide:1180px; --ease:cubic-bezier(.2,.7,.2,1);
 }
 *,*::before,*::after{box-sizing:border-box}
 html{overflow-x:clip;scroll-behavior:smooth;scroll-padding-top:calc(var(--bar) + 28px);-webkit-text-size-adjust:100%;color-scheme:dark}
@@ -32,7 +32,7 @@ strong{font-weight:500;color:var(--paper)}
 .act:active .keycap{transform:translateY(2px)}
 
 /* ---------- шапка ---------- */
-.nk-navbar{position:fixed;inset:0 0 auto;z-index:20;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;padding:0 clamp(14px,2.4vw,34px);background:linear-gradient(#0a0b07 80%,#0a0b0700)}
+.nk-navbar{position:fixed;inset:0 0 auto;z-index:20;height:var(--bar);display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:20px;padding:0 var(--edge);background:linear-gradient(#0a0b07 80%,#0a0b0700)}
 .nk-navbar.over{background:linear-gradient(#0a0b07e0,#0a0b0700)}
 .nk-nav-logo{justify-self:start;line-height:0}
 .nk-nav-logo img{width:auto;height:40px}
@@ -67,15 +67,15 @@ strong{font-weight:500;color:var(--paper)}
 .hero.playing .gets{margin-top:76px}
 
 /* завантаження і підтримка */
-.gets{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:22px;margin-top:34px}
-.get{--side-c:#4a1d0c;display:flex;align-items:center;gap:15px;min-height:66px;padding:9px 24px 9px 20px;border-radius:12px;text-align:left;text-decoration:none;color:var(--ink);background:radial-gradient(120% 140% at 30% 0,#fffef8,#e9e6d6 60%,#d8d4c0);box-shadow:inset 0 2px 0 #ffffff8c,0 8px 0 var(--side-c),0 8px 0 4px #000,0 20px 26px #000a;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
+.gets{display:flex;flex-wrap:wrap;justify-content:center;align-items:stretch;gap:22px;margin-top:34px}
+.get{--side-c:#4a1d0c;display:flex;align-items:center;gap:15px;min-height:80px;padding:9px 24px 9px 20px;border-radius:12px;text-align:left;text-decoration:none;color:var(--ink);background:radial-gradient(120% 140% at 30% 0,#fffef8,#e9e6d6 60%,#d8d4c0);box-shadow:inset 0 2px 0 #ffffff8c,0 8px 0 var(--side-c),0 8px 0 4px #000,0 20px 26px #000a;transition:transform .15s var(--ease),box-shadow .15s var(--ease)}
 .get[hidden]{display:none}
 .get b{display:block;font:600 21px/1.15 var(--head);text-transform:uppercase;white-space:nowrap}
 .get small{display:block;margin-top:3px;font-size:14px;line-height:1.2;color:#4c493d}
 .get svg{flex:none;width:32px;height:32px}
 .get .can{width:27px;height:46px}
 .get-pay svg{color:#1f4fa3}
-.get-main{min-height:80px;padding:12px 34px 12px 26px}
+.get-main{padding:12px 34px 12px 26px}
 .get-main b{font-size:29px}.get-main small{font-size:15px}
 .get-main svg{width:46px;height:46px;color:#b4530f}
 .get-bmc{--side-c:#7f3a1d;background:radial-gradient(120% 140% at 30% 0,#f3b45f,#e09232 62%,#cf8226)}
@@ -86,7 +86,7 @@ strong{font-weight:500;color:var(--paper)}
 /* жива картинка під кнопками */
 .film{position:relative;height:min(82svh,56.25vw);min-height:380px;overflow:hidden}
 .film video{width:100%;height:100%;object-fit:cover;object-position:62% 70%}
-.film .act{position:absolute;z-index:3;left:clamp(18px,5vw,84px);bottom:clamp(56px,8vw,112px);text-shadow:0 1px 10px #000}
+.film .act{position:absolute;z-index:3;left:var(--edge);bottom:clamp(56px,8vw,112px);text-shadow:0 1px 10px #000}
 .ash{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .torn{position:absolute;left:0;right:0;height:clamp(46px,7vw,104px);background:var(--ground);pointer-events:none;z-index:2}
 .torn-bottom{bottom:-1px;-webkit-mask:url(../media/ui/border-bottom.webp) center/100% 100% no-repeat;mask:url(../media/ui/border-bottom.webp) center/100% 100% no-repeat}
@@ -361,6 +361,7 @@ dialog::backdrop{background:#050603f2}
 @media (max-width:1180px){
   .nk-container{grid-template-columns:minmax(0,1fr)}
   .nk-sidebar{display:none}
+  :root{--edge:clamp(16px,3vw,44px)}
   .nk-blog-post{grid-column:1}
   .menu-open{display:grid}
 }

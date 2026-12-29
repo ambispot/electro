@@ -2,7 +2,7 @@
 window.TEXTS = {
   uk: {
     noname: "Назва мода", modBare: "Мод", modNamed: "Мод «{n}»",
-    tabTitle: "Журнал розробника",
+    tabTitle: "Журнал розробки",
     langAria: "Мова сторінки", navAria: "Розділи журналу",
 
     heroSub: "Електрогітара, ламповий комбік і живий провід для S.T.A.L.K.E.R. 2. Журнал про те, як вони з’явилися в Зоні.",
@@ -53,7 +53,7 @@ window.TEXTS = {
     s_bare: "Без комбіка", s_amp: "З комбіком", s_play: "Слухати", s_stop: "Стоп", s_wait: "Завантаження…", s_fail: "Звук не завантажився. Спробуйте ще раз.",
     sound_2: "Комбік звучить із того місця, де стоїть. Якщо він праворуч, гітара голосніша праворуч. Відійдете далі, і звук стихне, а луни стане більше.",
     str_h: "Окремі струни на клавішах 1⁠–⁠6",
-    str_1: "Мишею граються акорди, а клавіші від 1 до 6 щипають окремі струни взятого акорду. 1 найтонша, 6 басова. Тримати можна кілька струн одразу.",
+    str_1: "Акорд вибирають рухом миші або клавішами F1⁠–⁠F6, а кнопки миші грають його боєм. Клавіші від 1 до 6 щипають окремі струни взятого акорду. 1 найтонша, 6 басова. Тримати можна кілька струн одразу.",
     str_vib: "Коротке натискання дає звичайну ноту. Якщо клавішу не відпускати, палець на грифі починає розгойдувати струну, і нота плавно переходить у вібрато. Із комбіком вона тягнеться, скільки тримаєте, а без нього стихає сама.",
     str_2: "Спробуйте тут: виберіть акорд, натискайте й утримуйте клавіші 1⁠–⁠6 або проведіть по струнах. Звук порахував той самий рушій, що працює в моді.",
     str_aria: "Струна", str_wheel: "Акорд",
@@ -70,7 +70,7 @@ window.TEXTS = {
     yt2_h: "Далі буде на YouTube", yt2_p: "Відео із Зони, нові пісні на електрогітарі й підказки, як їх зіграти самому.",
 
     fire_h: "Сісти, зіграти, перекусити",
-    fire_1: "На краю крана в Ріхтера тепер можна сісти. Там Скіф не лише грає, а й їсть і п’є зі швидких слотів: хліб, консерви, воду чи горілку. Якщо в руках гітара, він спочатку її відкладе.",
+    fire_1: "Перекусити можна в точці спостереження, де Скіф може сісти: на краю крана в Ріхтера. Там він не лише грає, а й їсть і п’є зі швидких слотів: хліб, консерви, воду чи горілку. Якщо в руках гітара, він спочатку її відкладе.",
     fire_2: "Поки Скіф грає, погляд рухається плавно, без ривків. W, A, S, D ведуть камеру, R піднімає її до горизонту, а F повертає до струн.",
     fire_cap: "Скіф перекушує консервами та хлібом, не встаючи з місця. Запис із гри.",
 
@@ -84,10 +84,10 @@ window.TEXTS = {
     log_now: "зараз",
     log: [
       ["0.9.1", "26 грудня 2026", "Гітара сидячи", ["Коли Скіф уже сидить, він бере гітару одразу, не підводячись.", "Перша публічна бета. Перевірено у Steam на збірці гри 27465765. Репліки поки що лише українською."]],
-      ["0.9", "26 грудня 2026", "Рука на кілку", ["Нова анімація: Скіф сам підкручує кілок і перевіряє стрій ударом по струнах.", "На комбіку тепер стоїть ім’я Ріхтера: Richter.", "Точніший хват, коли Скіф підіймає комбік або ставить його на землю."]],
+      ["0.9", "26 грудня 2026", "Рука на кілку", ["Нова анімація: Скіф сам підкручує кілок і перевіряє стрій ударом по струнах.", "Точніший хват, коли Скіф підіймає комбік або ставить його на землю."]],
       ["0.8", "26 грудня 2026", "Стрій", ["Електрогітару можна настроїти під пісню: від −6 до +6 півтонів клавішами <kbd>−</kbd>, <kbd>=</kbd> і <kbd>0</kbd>.", "У звуковому банку з’явилися ще два лади."]],
       ["0.7", "25 грудня 2026", "Живіші струни", ["Утримана клавіша <kbd>1⁠–⁠6</kbd> плавно переходить у вібрато.", "Без комбіка нота згасає сама, як на справжній непідключеній гітарі.", "Комбік продають четверо торговців поруч зі своїм звичайним товаром."]],
-      ["0.6", "25 грудня 2026", "Подарунок Ріхтера", ["Електрогітара й комбік стали частиною сюжету: вони чекають на Скіфа після розмови на крані.", "Окремі анімації, у яких Скіф підіймає гітару й комбік і роздивляється їх.", "Нові репліки персонажів."]],
+      ["0.6", "25 грудня 2026", "Подарунок Ріхтера", ["Електрогітара й комбік стали частиною сюжету: вони чекають на Скіфа після розмови на крані.", "Окремі анімації, у яких Скіф підіймає гітару й комбік і роздивляється їх.", "У точці спостереження на крані Ріхтера Скіф може сісти, а сидячи ще й перекусити зі швидких слотів.", "Нові репліки персонажів."]],
       ["0.5", "24 грудня 2026", "Дві гітари", ["Акустика залишається зі своєю моделлю і своїм звуком, електрогітара стала окремим предметом у рюкзаку.", "Гітари перемикаються в колесі: <kbd>Tab</kbd> і <kbd>X</kbd>.", "Без комбіка поруч електрогітара дає лише тихі голі струни."]],
       ["0.4", "23 грудня 2026", "Власний звук", ["Окремий звуковий рушій для електрогітари: бій мишею, струни на <kbd>1⁠–⁠6</kbd>, три тембри на <kbd>T</kbd>, гучність на <kbd>PgUp</kbd> і <kbd>PgDn</kbd>.", "Звук іде з того місця, де стоїть комбік.", "Анімація підключення: Скіф підносить гітару до очей і вставляє штекер."]],
       ["0.3", "23 грудня 2026", "Комбік у руках", ["«Використати» в рюкзаку: Скіф бере комбік у руки, присідає й ставить його перед собою."]],
@@ -107,7 +107,7 @@ window.TEXTS = {
 
   en: {
     noname: "Mod name", modBare: "The mod", modNamed: "{n}",
-    tabTitle: "Developer journal",
+    tabTitle: "Development journal",
     langAria: "Page language", navAria: "Journal sections",
 
     heroSub: "An electric guitar, a tube amp and a live cable for S.T.A.L.K.E.R. 2. A journal of how they made it into the Zone.",
@@ -158,7 +158,7 @@ window.TEXTS = {
     s_bare: "Without the amp", s_amp: "With the amp", s_play: "Listen", s_stop: "Stop", s_wait: "Loading…", s_fail: "The sound did not load. Please try again.",
     sound_2: "The amp is heard from where it stands. If it is on your right, the guitar is louder on the right. Walk away and it gets quieter, with more echo.",
     str_h: "Single strings on keys 1⁠–⁠6",
-    str_1: "The mouse plays chords, and keys 1 to 6 pluck single strings of the chord you hold. 1 is the thinnest, 6 the bass. You can hold several strings at once.",
+    str_1: "Pick a chord by moving the mouse or with F1⁠–⁠F6, and strum it with the mouse buttons. Keys 1 to 6 pluck single strings of the chord you hold. 1 is the thinnest, 6 the bass. You can hold several strings at once.",
     str_vib: "A short press gives a plain note. Keep the key down and the finger on the neck starts to rock the string, so the note glides into vibrato. With the amp it lasts as long as you hold it, without the amp it fades by itself.",
     str_2: "Try it here: pick a chord, then press and hold keys 1⁠–⁠6 or sweep across the strings. The sound was computed by the same engine that runs in the mod.",
     str_aria: "String", str_wheel: "Chord",
@@ -175,7 +175,7 @@ window.TEXTS = {
     yt2_h: "To be continued on YouTube", yt2_p: "Videos from the Zone, new songs on the electric guitar and hints for playing them yourself.",
 
     fire_h: "Sit down, play, have a bite",
-    fire_1: "There is now a place to sit at the edge of Richter’s crane. Skif can play there, and he can eat and drink from the quick slots: bread, canned food, water or vodka. If he is holding the guitar, he puts it away first.",
+    fire_1: "You can have a bite at the viewpoint where Skif can sit down: the edge of Richter’s crane. He can play there, and he can eat and drink from the quick slots: bread, canned food, water or vodka. If he is holding the guitar, he puts it away first.",
     fire_2: "While Skif plays, the view moves smoothly, without jerks. W, A, S and D lead the camera, R raises it to the horizon, F brings it back to the strings.",
     fire_cap: "Skif has some canned food and bread without getting up. Game footage.",
 
@@ -189,10 +189,10 @@ window.TEXTS = {
     log_now: "current",
     log: [
       ["0.9.1", "26 December 2026", "Guitar while seated", ["When Skif is already sitting, he takes the guitar right away, without getting up.", "First public beta. Tested on Steam, game build 27465765. Voice lines are in Ukrainian only for now."]],
-      ["0.9", "26 December 2026", "Hand on the peg", ["New animation: Skif turns the tuning peg himself and checks the tuning with a strum.", "The amp now carries Richter’s name.", "A more accurate grip when Skif lifts the amp or puts it down."]],
+      ["0.9", "26 December 2026", "Hand on the peg", ["New animation: Skif turns the tuning peg himself and checks the tuning with a strum.", "A more accurate grip when Skif lifts the amp or puts it down."]],
       ["0.8", "26 December 2026", "Tuning", ["The electric guitar can be tuned to a song: from −6 to +6 semitones with <kbd>−</kbd>, <kbd>=</kbd> and <kbd>0</kbd>.", "Two more frets in the sound bank."]],
       ["0.7", "25 December 2026", "Livelier strings", ["Holding a <kbd>1⁠–⁠6</kbd> key eases the note into vibrato.", "Without the amp a note dies away by itself, like on a real unplugged guitar.", "Four traders sell the amp next to their usual goods."]],
-      ["0.6", "25 December 2026", "Richter’s gift", ["The electric guitar and the amp became part of the story: they wait for Skif after the talk on the crane.", "Separate animations of Skif lifting the guitar and the amp and looking them over.", "New character lines."]],
+      ["0.6", "25 December 2026", "Richter’s gift", ["The electric guitar and the amp became part of the story: they wait for Skif after the talk on the crane.", "Separate animations of Skif lifting the guitar and the amp and looking them over.", "At the viewpoint on Richter’s crane Skif can sit down, and while seated he can eat and drink from the quick slots.", "New character lines."]],
       ["0.5", "24 December 2026", "Two guitars", ["The acoustic keeps its own model and sound, the electric guitar became a separate item in the backpack.", "Switch guitars in the wheel: <kbd>Tab</kbd> and <kbd>X</kbd>.", "With no amp nearby the electric guitar gives only quiet, bare strings."]],
       ["0.4", "23 December 2026", "A sound of its own", ["A separate sound engine for the electric guitar: strumming with the mouse, strings on <kbd>1⁠–⁠6</kbd>, three tones on <kbd>T</kbd>, volume on <kbd>PgUp</kbd> and <kbd>PgDn</kbd>.", "The sound comes from where the amp stands.", "Plugging in: Skif lifts the guitar to his eyes and pushes the plug into the jack."]],
       ["0.3", "23 December 2026", "Amp in hand", ["“Use” in the backpack: Skif takes the amp in his hands, crouches and puts it down in front of him."]],

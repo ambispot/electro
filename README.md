@@ -1,6 +1,6 @@
 # Electro / Електра
 
-Developer journal of **Electro**, a fan mod that adds an electric guitar, an amp and a cable to S.T.A.L.K.E.R. 2: Heart of Chornobyl.
+Development journal of **Electro**, a fan mod that adds an electric guitar, an amp and a cable to S.T.A.L.K.E.R. 2: Heart of Chornobyl.
 Turn the models around, hear the guitar with and without the amp, pluck the strings and follow every version.
 
 Open the journal: [English](https://ambispot.github.io/electro/?lang=en) · [Українською](https://ambispot.github.io/electro/?lang=uk)
