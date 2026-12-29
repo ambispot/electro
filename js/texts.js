@@ -1,0 +1,212 @@
+/* Усі тексти сторінки. {mod} замінюється на назву з config.js («Мод», поки назви немає). */
+window.TEXTS = {
+  uk: {
+    noname: "Назва мода", modBare: "Мод", modNamed: "Мод «{n}»",
+    tabTitle: "Журнал розробника",
+    langAria: "Мова сторінки", navAria: "Розділи журналу",
+
+    heroSub: "Електрогітара, ламповий комбік і живий провід для S.T.A.L.K.E.R. 2. Журнал про те, як вони з’явилися в Зоні.",
+    heroRead: "Читати журнал",
+    get_mod: "Завантажити", get_mod_s: "Бета 0.9.1 на Nexus Mods", get_pay: "Підтримати", get_bmc: "Пригостити «Non Stop»", promoTube: "Відкрити на YouTube",
+    promoTitle: "Промовідео", promoSoon: "Ще монтується. Скоро буде тут.", promoPlay: "Дивитися", promoClose: "Закрити",
+
+    n_add: "Друга гітара", n_bag: "Рюкзак", n_models: "Моделі", n_hands: "Подарунок Ріхтера", n_cord: "Провід", n_sound: "Звук", n_tune: "Стрій", n_fire: "Привал", n_keys: "Керування", n_log: "Лог версій", n_shots: "Кадри",
+
+    add_h: "Друга гітара, а не заміна першої",
+    add_1: "{mod} <strong>додає</strong> в гру електрогітару й комбік. Акустика, яку Скіф носить із собою, нікуди не зникає: залишаються і її модель, і її звук. Між двома гітарами можна перемикатися просто в колесі на Tab.",
+    add_2: "В електрогітари свої правила. Вона підключається проводом і звучить із комбіка, а комбік треба принести, поставити на землю й не відходити від нього далеко.",
+    add_cap: "Електрогітара, комбік і провід між ними. Рендер у Blender.",
+
+    bag_h: "Дві гітари й комбік у рюкзаку",
+    bag_1: "Усі три речі лежать в інвентарі як звичайні предмети: з іконками, вагою, ціною та описом. Наведіть на предмет курсор або торкніться його, щоб прочитати підпис із гри.",
+    bag_inv: "Інвентар", bag_kg: "кг",
+    it_ac: "Стара акустика", it_ac_d: "Гітара, яку Скіф тягає з собою з перших днів. Дека потерта, на боці наліпка. Стрій тримає на чесному слові.",
+    it_el: "Електрогітара", it_el_d: "Подарунок Ріхтера. Лак облущився, звукознімачі живі. Потрібні комбік і кабель, зате чути на все звалище.",
+    it_am: "Гітарний комбік", it_am_d: "Пошарпаний ламповий комбік, на боці хтось надряпав «УКРИТТЯ». Кабель на місці. Звуку від нього небагато, зате біля вогнища одразу затишніше.",
+    bag_2: "Комбік можна купити в кількох торговців. У рюкзаку в нього своє місце, і туди ж він повертається, коли його підбирають із землі. «Використати» активує й ставить комбік на землю.",
+
+    models_h: "Від сітки до подряпин",
+    models_1: "Гітару й комбік зроблено в Blender за референсами. Ручки, гнізда, кілки, струни й дріт, що стирчить із решітки, тут справжня геометрія. Тріщини лаку, стерті кути та «УКРИТТЯ» на боці комбіка живуть у текстурах 4096 × 4096.",
+    models_2: "Потягніть повзунок і подивіться, як модель проходить три стани: сітка, форма, матеріал.",
+    m_wire: "Сітка", m_clay: "Форма", m_final: "Матеріал", m_gtr: "Гітара", m_amp: "Комбік",
+    m_tris: "трикутників у моделі", m_slider: "Стан моделі: від сітки до матеріалу",
+    models_3: "А тут їх можна покрутити, як під час огляду предмета. Тягніть вліво або вправо.",
+    m_turn: "Крутити модель", models_g: "Деталі зблизька",
+    d_ampclose: "Панель комбіка: два входи й шість ручок", d_ampside: "«УКРИТТЯ» надряпано на боці", d_ampback: "Ззаду видно динамік", d_gtrbody: "Корпус: лак стерся до дерева", d_gtrhead: "Голова грифа", d_gtrback: "Спинка", d_jack: "Штекер у гнізді гітари",
+
+    hands_h: "Електрогітара вплетена в сюжет",
+    hands_1: "Електрогітара не з’являється в рюкзаку сама собою. Її підганяє Ріхтер після розмови на крані: гітара й комбік уже чекають неподалік. Для цієї миті зроблено окремі анімації, у яких Скіф підіймає обидві речі, та нові репліки персонажів. Так зблизька він роздивляється їх лише тут.",
+    hands_2: "Кожен рух спершу складається в Blender, а потім їде в гру. Потягніть шторку: ліворуч робочий рендер, праворуч та сама мить у грі.",
+    w_render: "Рендер", w_game: "Гра", w_drag: "Шторка між рендером і грою", w_play: "Грати", w_pause: "Пауза", w_sec: "с", w_prev: "Попередні кадри", w_next: "Наступні кадри",
+    c_guitar: "Підібрати гітару", c_guitar_d: "Перше знайомство з подарунком Ріхтера. Скіф бере гітару за гриф біля самого корпусу, підносить до очей і роздивляється. Потім підхоплює знизу другою рукою та прибирає.",
+    c_amp: "Підняти комбік", c_amp_d: "Та сама сцена, черга комбіка. Двома руками, з нахилом уперед: спочатку огляд зблизька, і лише потім комбік зникає в рюкзаку.",
+    c_put: "Використати комбік із рюкзака", c_put_d: "Ця анімація вже не з сюжетної сцени. Вона грає щоразу, коли в рюкзаку вибирають «Використати»: у руках з’являється комбік, Скіф присідає й ставить його перед собою.",
+    hands_3: "Найдовше шліфувалися дрібниці: зап’ястя, хват під самим дном гітари, вага комбіка в руках і легке погойдування камери наприкінці.",
+
+    cord_h: "Провід, який лежить на землі",
+    cord_1: "Провід тягнеться від гітари до комбіка, провисає, лягає на землю й рухається разом зі Скіфом. Вистачає його на вісім метрів. Це не намальована лінія, а мотузка з власною фізикою.",
+    c_plug: "Підключити гітару", c_plug_d: "Дістаючи гітару, Скіф сам підносить її до очей і вставляє штекер у гніздо. Струни оживають, коли провід на місці.",
+    cord_3: "Окремо довелося попрацювати над товщиною проводу, його довжиною та над тим, як він лягає на нерівну землю.",
+
+    sound_h: "Без комбіка це не той звук",
+    sound_1: "Сама електрогітара дає лише струни: тихо, сухо, і нота швидко гасне. Поставте комбік поруч, і той самий акорд зазвучить на повну. Послухайте один уривок двома способами й перемикайте просто під час гри.",
+    s_bare: "Без комбіка", s_amp: "З комбіком", s_play: "Слухати", s_stop: "Стоп", s_wait: "Завантаження…", s_fail: "Звук не завантажився. Спробуйте ще раз.",
+    sound_2: "Комбік звучить із того місця, де стоїть. Якщо він праворуч, гітара голосніша праворуч. Відійдете далі, і звук стихне, а луни стане більше.",
+    str_h: "Окремі струни на клавішах 1⁠–⁠6",
+    str_1: "Мишею граються акорди, а клавіші від 1 до 6 щипають окремі струни взятого акорду. 1 найтонша, 6 басова. Тримати можна кілька струн одразу.",
+    str_vib: "Коротке натискання дає звичайну ноту. Якщо клавішу не відпускати, палець на грифі починає розгойдувати струну, і нота плавно переходить у вібрато. Із комбіком вона тягнеться, скільки тримаєте, а без нього стихає сама.",
+    str_2: "Спробуйте тут: виберіть акорд, натискайте й утримуйте клавіші 1⁠–⁠6 або проведіть по струнах. Звук порахував той самий рушій, що працює в моді.",
+    str_aria: "Струна", str_wheel: "Акорд",
+
+    tune_h: "Стрій під справжню пісню",
+    tune_1: "Тепер електрогітару можна настроїти, і справжніх пісень, які вдасться на ній зіграти, стає значно більше.",
+    tune_2: "Кожну пісню записано на своїй висоті, тому зі звичайним строєм акорди часто не збігаються із записом. Клавіша <kbd>−</kbd> опускає всі струни на півтону, <kbd>=</kbd> підіймає, <kbd>0</kbd> повертає звичайний стрій. Діапазон від −6 до +6: акорди берете ті самі, а звучать вони в тон пісні.",
+    c_tune: "Підкрутити кілок", c_tune_d: "Скіф тягнеться до голови грифа, підкручує кілок і проводить по струнах, щоб почути новий стрій. Натиснете кілька разів поспіль, і він підкрутить стільки ж разів.",
+    song_h: "«Друг» на клавіатурі",
+    song_1: "Увімкніть фрагмент і стежте за клавішами. Спершу стрій: <kbd>0</kbd>, потім двічі <kbd>−</kbd>. Далі <kbd>F1⁠–⁠F6</kbd> беруть акорди, а <kbd>1⁠–⁠6</kbd> щипають струни. Клавіша світиться, поки її тримають. Разом із <kbd>Tab</kbd> ті самі <kbd>F1⁠–⁠F6</kbd> дають другий набір акордів.",
+    song_tune: "Стрій", song_chord: "Акорд", song_aria: "Клавіатура, на якій підсвічуються клавіші пісні", song_play: "Грати «Друг»",
+    song_by: "Кавер на пісню «ДК Енергетик і Small Depo – Друг», зіграний у грі.",
+    yt_h: "Більше пісень для цієї гітари", yt_p: "Розкладки, стрій і підказки для інших пісень виходитимуть на каналі Ambispot.", yt_go: "Підписатися",
+    yt2_h: "Далі буде на YouTube", yt2_p: "Відео із Зони, нові пісні на електрогітарі й підказки, як їх зіграти самому.",
+
+    fire_h: "Сісти, зіграти, перекусити",
+    fire_1: "На краю крана в Ріхтера тепер можна сісти. Там Скіф не лише грає, а й їсть і п’є зі швидких слотів: хліб, консерви, воду чи горілку. Якщо в руках гітара, він спочатку її відкладе.",
+    fire_2: "Поки Скіф грає, погляд рухається плавно, без ривків. W, A, S, D ведуть камеру, R піднімає її до горизонту, а F повертає до струн.",
+    fire_cap: "Скіф перекушує консервами та хлібом, не встаючи з місця. Запис із гри.",
+
+    keys_h: "Керування",
+    k_guitar: "Гітара", k_amp: "Комбік", k_look: "Погляд",
+    k_g: "дістати або прибрати гітару", k_x: "вибрати акустику чи електрогітару", k_mouse: "бій униз і вгору", k_move: "Миша", k_or: "або", k_f: "вибрати акорд: рухом миші або клавішами", k_s: "окремі струни, утримання дає вібрато", k_tune: "стрій електрогітари: нижче, вище, звичайний", k_t: "тембр", k_v: "гучність",
+    k_use: "поставити комбік із рюкзака", k_use_k: "Використати", k_w: "плавно вести камеру", k_r: "до горизонту", k_ff: "до струн", lmb: "ЛКМ", rmb: "ПКМ",
+
+    log_h: "Лог версій",
+    log_1: "Мод ще в розробці, тому номери поки починаються з нуля. Найновіша версія вгорі.",
+    log_now: "зараз",
+    log: [
+      ["0.9.1", "26 грудня 2026", "Гітара сидячи", ["Коли Скіф уже сидить, він бере гітару одразу, не підводячись.", "Перша публічна бета. Перевірено у Steam на збірці гри 27465765. Репліки поки що лише українською."]],
+      ["0.9", "26 грудня 2026", "Рука на кілку", ["Нова анімація: Скіф сам підкручує кілок і перевіряє стрій ударом по струнах.", "На комбіку тепер стоїть ім’я Ріхтера: Richter.", "Точніший хват, коли Скіф підіймає комбік або ставить його на землю."]],
+      ["0.8", "26 грудня 2026", "Стрій", ["Електрогітару можна настроїти під пісню: від −6 до +6 півтонів клавішами <kbd>−</kbd>, <kbd>=</kbd> і <kbd>0</kbd>.", "У звуковому банку з’явилися ще два лади."]],
+      ["0.7", "25 грудня 2026", "Живіші струни", ["Утримана клавіша <kbd>1⁠–⁠6</kbd> плавно переходить у вібрато.", "Без комбіка нота згасає сама, як на справжній непідключеній гітарі.", "Комбік продають четверо торговців поруч зі своїм звичайним товаром."]],
+      ["0.6", "25 грудня 2026", "Подарунок Ріхтера", ["Електрогітара й комбік стали частиною сюжету: вони чекають на Скіфа після розмови на крані.", "Окремі анімації, у яких Скіф підіймає гітару й комбік і роздивляється їх.", "Нові репліки персонажів."]],
+      ["0.5", "24 грудня 2026", "Дві гітари", ["Акустика залишається зі своєю моделлю і своїм звуком, електрогітара стала окремим предметом у рюкзаку.", "Гітари перемикаються в колесі: <kbd>Tab</kbd> і <kbd>X</kbd>.", "Без комбіка поруч електрогітара дає лише тихі голі струни."]],
+      ["0.4", "23 грудня 2026", "Власний звук", ["Окремий звуковий рушій для електрогітари: бій мишею, струни на <kbd>1⁠–⁠6</kbd>, три тембри на <kbd>T</kbd>, гучність на <kbd>PgUp</kbd> і <kbd>PgDn</kbd>.", "Звук іде з того місця, де стоїть комбік.", "Анімація підключення: Скіф підносить гітару до очей і вставляє штекер."]],
+      ["0.3", "23 грудня 2026", "Комбік у руках", ["«Використати» в рюкзаку: Скіф бере комбік у руки, присідає й ставить його перед собою."]],
+      ["0.2", "23 грудня 2026", "Провід", ["Провід від гітари до комбіка: провисає, лягає на землю й тягнеться за Скіфом.", "Гітара на клавіші <kbd>G</kbd>."]],
+      ["0.1", "22 грудня 2026", "Перша збірка", ["Моделі електрогітари й комбіка в грі.", "Комбік як предмет у рюкзаку: іконка, вага, ціна, опис.", "Старі збереження працюють далі."]]
+    ],
+
+    shots_h: "Кадри з Зони",
+    sh1: "Комбік над Зоною", sh2: "Електрогітара чекає біля комбіка", sh3: "Огляд нової гітари", sh4: "Гра на висоті", sh5: "Штекер біля гнізда", sh6: "Комбік у руках", sh7: "Акустика залишається",
+    bleed1: "Викид над ЧАЕС, комбік на даху",
+
+    foot_1: "Неофіційний фанатський мод. S.T.A.L.K.E.R. 2: Heart of Chornobyl належить GSC Game World, інші назви та торгові марки належать їхнім власникам.",
+    foot_2: "Записи струн: FreePats, FSBS Electric Guitar, ліцензія CC0.",
+    foot_3: "Про ШІ: значну частину коду написано з його допомогою. Кілька реплік Скіфа й Ріхтера теж зроблені з ШІ та ручною обробкою, голоси акторів гри не клоновані.",
+    social: "Ambispot у соцмережах", toTop: "На початок"
+  },
+
+  en: {
+    noname: "Mod name", modBare: "The mod", modNamed: "{n}",
+    tabTitle: "Developer journal",
+    langAria: "Page language", navAria: "Journal sections",
+
+    heroSub: "An electric guitar, a tube amp and a live cable for S.T.A.L.K.E.R. 2. A journal of how they made it into the Zone.",
+    heroRead: "Read the journal",
+    get_mod: "Download", get_mod_s: "Beta 0.9.1 on Nexus Mods", get_pay: "Donate", get_bmc: "Buy me a “Non Stop”", promoTube: "Open on YouTube",
+    promoTitle: "Promo video", promoSoon: "Still in the edit. It will be right here.", promoPlay: "Watch", promoClose: "Close",
+
+    n_add: "A second guitar", n_bag: "Backpack", n_models: "Models", n_hands: "Richter’s gift", n_cord: "Cable", n_sound: "Sound", n_tune: "Tuning", n_fire: "A break", n_keys: "Controls", n_log: "Version log", n_shots: "Frames",
+
+    add_h: "A second guitar, not a replacement",
+    add_1: "{mod} <strong>adds</strong> an electric guitar and an amp to the game. The acoustic Skif carries around stays where it was, with its own model and its own sound. You switch between the two right in the Tab wheel.",
+    add_2: "The electric plays by its own rules. It takes a cable and sounds through the amp, and the amp has to be brought along, set on the ground and kept close.",
+    add_cap: "The electric guitar, the amp and the cable between them. Blender render.",
+
+    bag_h: "Two guitars and an amp in the backpack",
+    bag_1: "All three sit in the inventory like any other item, each with an icon, a weight, a price and a description. Point at an item or tap it to read its in-game caption.",
+    bag_inv: "Inventory", bag_kg: "kg",
+    it_ac: "Old acoustic guitar", it_ac_d: "The guitar Skif has been carrying since day one. Worn top, a sticker on the side. It stays in tune out of sheer goodwill.",
+    it_el: "Electric guitar", it_el_d: "A gift from Richter. The finish is peeling, the pickups are alive. Needs an amp and a cable, but the whole dump can hear it.",
+    it_am: "Guitar amp", it_am_d: "A battered tube combo with \"УКРИТТЯ\" scratched into its side. The cable is still there. Not much of a sound left in it, but a campfire feels cosier with one.",
+    bag_2: "Several traders sell the amp. It has a place of its own in the backpack and goes back there when you pick it up off the ground. Use activates the amp and sets it on the ground.",
+
+    models_h: "From wireframe to scratches",
+    models_1: "The guitar and the amp were built in Blender from references. Knobs, sockets, tuners, strings and the wires sticking out of the grille are real geometry. Cracked lacquer, worn corners and the word УКРИТТЯ (\"shelter\") on the amp’s side live in 4096 × 4096 textures.",
+    models_2: "Drag the slider to take the model through its three states: wireframe, shape, material.",
+    m_wire: "Wireframe", m_clay: "Shape", m_final: "Material", m_gtr: "Guitar", m_amp: "Amp",
+    m_tris: "triangles in the model", m_slider: "Model state, from wireframe to material",
+    models_3: "Here you can turn them around, the way you inspect an item. Drag left or right.",
+    m_turn: "Turn the model", models_g: "Details up close",
+    d_ampclose: "The amp’s panel: two inputs, six knobs", d_ampside: "УКРИТТЯ scratched into the side", d_ampback: "The speaker shows from behind", d_gtrbody: "The body, worn down to bare wood", d_gtrhead: "The headstock", d_gtrback: "The back", d_jack: "The plug in the guitar’s socket",
+
+    hands_h: "The electric guitar is part of the story",
+    hands_1: "The electric guitar does not just turn up in the backpack. Richter hands it over after the talk on the crane: the guitar and the amp are already waiting nearby. The moment has animations of its own, in which Skif lifts both of them, and new lines for the characters. Only here does he look them over this closely.",
+    hands_2: "Every motion is put together in Blender first, then it goes into the game. Drag the divider: on the left is the working render, on the right the same instant in the game.",
+    w_render: "Render", w_game: "Game", w_drag: "Divider between the render and the game", w_play: "Play", w_pause: "Pause", w_sec: "s", w_prev: "Previous frames", w_next: "Next frames",
+    c_guitar: "Picking up the guitar", c_guitar_d: "A first meeting with Richter’s gift. Skif takes the guitar by the neck, right where it meets the body, lifts it to his eyes and looks it over. Then the other hand catches it from below and puts it away.",
+    c_amp: "Lifting the amp", c_amp_d: "The same scene, now the amp. Both hands, leaning in: first a close look, and only then does the amp go into the backpack.",
+    c_put: "Using the amp from the backpack", c_put_d: "This one is not from the story scene. It plays every time you choose Use in the backpack: the amp comes up in both hands, and Skif crouches to set it down in front of him.",
+    hands_3: "The small things took the longest: the wrists, the grip under the very bottom of the guitar, the weight of the amp in the hands and the slight sway of the camera at the end.",
+
+    cord_h: "A cable that lies on the ground",
+    cord_1: "The cable runs from the guitar to the amp, sags, settles on the ground and moves along with Skif. It reaches eight metres. It is not a drawn line but a rope with physics of its own.",
+    c_plug: "Plugging in", c_plug_d: "When Skif takes the guitar out, he raises it to his eyes and pushes the plug into the socket. The strings come alive once the cable is in.",
+    cord_3: "The cable’s thickness, its length and the way it settles on uneven ground each took work of their own.",
+
+    sound_h: "Without the amp it is not the same sound",
+    sound_1: "On its own the electric gives you bare strings: quiet, dry, and the note soon dies away. Put the amp next to you and the same chord opens up. Listen to one passage both ways and switch while it plays.",
+    s_bare: "Without the amp", s_amp: "With the amp", s_play: "Listen", s_stop: "Stop", s_wait: "Loading…", s_fail: "The sound did not load. Please try again.",
+    sound_2: "The amp is heard from where it stands. If it is on your right, the guitar is louder on the right. Walk away and it gets quieter, with more echo.",
+    str_h: "Single strings on keys 1⁠–⁠6",
+    str_1: "The mouse plays chords, and keys 1 to 6 pluck single strings of the chord you hold. 1 is the thinnest, 6 the bass. You can hold several strings at once.",
+    str_vib: "A short press gives a plain note. Keep the key down and the finger on the neck starts to rock the string, so the note glides into vibrato. With the amp it lasts as long as you hold it, without the amp it fades by itself.",
+    str_2: "Try it here: pick a chord, then press and hold keys 1⁠–⁠6 or sweep across the strings. The sound was computed by the same engine that runs in the mod.",
+    str_aria: "String", str_wheel: "Chord",
+
+    tune_h: "Tuned to a real song",
+    tune_1: "The electric guitar can now be tuned, and that opens up far more real songs you can play on it.",
+    tune_2: "Every song is recorded at its own pitch, so in the normal tuning the chords often do not match the record. The <kbd>−</kbd> key lowers all the strings by a semitone, <kbd>=</kbd> raises them, <kbd>0</kbd> brings back the normal tuning. The range is −6 to +6: you take the same chords, and they sound in key with the song.",
+    c_tune: "Turning a tuning peg", c_tune_d: "Skif reaches for the headstock, turns a peg and brushes the strings to hear the new tuning. Press the key several times in a row and he turns it just as many times.",
+    song_h: "“Друг” on the keyboard",
+    song_1: "Start the passage and watch the keys. First the tuning: <kbd>0</kbd>, then <kbd>−</kbd> twice. After that <kbd>F1⁠–⁠F6</kbd> take the chords and <kbd>1⁠–⁠6</kbd> pluck the strings. A key stays lit for as long as it is held. With <kbd>Tab</kbd> the same <kbd>F1⁠–⁠F6</kbd> give a second set of chords.",
+    song_tune: "Tuning", song_chord: "Chord", song_aria: "A keyboard that lights up the keys of the song", song_play: "Play “Друг”",
+    song_by: "A cover of “ДК Енергетик and Small Depo – Друг”, played in the game.",
+    yt_h: "More songs for this guitar", yt_p: "Key layouts, tunings and hints for other songs will come out on the Ambispot channel.", yt_go: "Subscribe",
+    yt2_h: "To be continued on YouTube", yt2_p: "Videos from the Zone, new songs on the electric guitar and hints for playing them yourself.",
+
+    fire_h: "Sit down, play, have a bite",
+    fire_1: "There is now a place to sit at the edge of Richter’s crane. Skif can play there, and he can eat and drink from the quick slots: bread, canned food, water or vodka. If he is holding the guitar, he puts it away first.",
+    fire_2: "While Skif plays, the view moves smoothly, without jerks. W, A, S and D lead the camera, R raises it to the horizon, F brings it back to the strings.",
+    fire_cap: "Skif has some canned food and bread without getting up. Game footage.",
+
+    keys_h: "Controls",
+    k_guitar: "Guitar", k_amp: "Amp", k_look: "View",
+    k_g: "take out or put away the guitar", k_x: "choose the acoustic or the electric", k_mouse: "strum down and up", k_move: "Mouse", k_or: "or", k_f: "pick a chord with the mouse or the keys", k_s: "single strings, hold for vibrato", k_tune: "tuning of the electric: lower, higher, normal", k_t: "tone", k_v: "volume",
+    k_use: "set the amp down from the backpack", k_use_k: "Use", k_w: "lead the camera smoothly", k_r: "to the horizon", k_ff: "to the strings", lmb: "LMB", rmb: "RMB",
+
+    log_h: "Version log",
+    log_1: "The mod is still in development, so for now the numbers start from zero. The newest version is on top.",
+    log_now: "current",
+    log: [
+      ["0.9.1", "26 December 2026", "Guitar while seated", ["When Skif is already sitting, he takes the guitar right away, without getting up.", "First public beta. Tested on Steam, game build 27465765. Voice lines are in Ukrainian only for now."]],
+      ["0.9", "26 December 2026", "Hand on the peg", ["New animation: Skif turns the tuning peg himself and checks the tuning with a strum.", "The amp now carries Richter’s name.", "A more accurate grip when Skif lifts the amp or puts it down."]],
+      ["0.8", "26 December 2026", "Tuning", ["The electric guitar can be tuned to a song: from −6 to +6 semitones with <kbd>−</kbd>, <kbd>=</kbd> and <kbd>0</kbd>.", "Two more frets in the sound bank."]],
+      ["0.7", "25 December 2026", "Livelier strings", ["Holding a <kbd>1⁠–⁠6</kbd> key eases the note into vibrato.", "Without the amp a note dies away by itself, like on a real unplugged guitar.", "Four traders sell the amp next to their usual goods."]],
+      ["0.6", "25 December 2026", "Richter’s gift", ["The electric guitar and the amp became part of the story: they wait for Skif after the talk on the crane.", "Separate animations of Skif lifting the guitar and the amp and looking them over.", "New character lines."]],
+      ["0.5", "24 December 2026", "Two guitars", ["The acoustic keeps its own model and sound, the electric guitar became a separate item in the backpack.", "Switch guitars in the wheel: <kbd>Tab</kbd> and <kbd>X</kbd>.", "With no amp nearby the electric guitar gives only quiet, bare strings."]],
+      ["0.4", "23 December 2026", "A sound of its own", ["A separate sound engine for the electric guitar: strumming with the mouse, strings on <kbd>1⁠–⁠6</kbd>, three tones on <kbd>T</kbd>, volume on <kbd>PgUp</kbd> and <kbd>PgDn</kbd>.", "The sound comes from where the amp stands.", "Plugging in: Skif lifts the guitar to his eyes and pushes the plug into the jack."]],
+      ["0.3", "23 December 2026", "Amp in hand", ["“Use” in the backpack: Skif takes the amp in his hands, crouches and puts it down in front of him."]],
+      ["0.2", "23 December 2026", "The cord", ["A cord from the guitar to the amp: it sags, lies on the ground and trails after Skif.", "The guitar on the <kbd>G</kbd> key."]],
+      ["0.1", "22 December 2026", "First build", ["Electric guitar and amp models in the game.", "The amp as a backpack item: icon, weight, price, description.", "Old saves keep working."]]
+    ],
+
+    shots_h: "Frames from the Zone",
+    sh1: "The amp above the Zone", sh2: "The electric waits by the amp", sh3: "A first look at the new guitar", sh4: "Playing high up", sh5: "The plug at the socket", sh6: "The amp in both hands", sh7: "The acoustic stays",
+    bleed1: "An emission over the ChNPP, the amp on a roof",
+
+    foot_1: "An unofficial fan mod. S.T.A.L.K.E.R. 2: Heart of Chornobyl belongs to GSC Game World; other names and trademarks belong to their owners.",
+    foot_2: "String recordings: FreePats, FSBS Electric Guitar, CC0 licence.",
+    foot_3: "About AI: much of the code was written with its help. A few lines by Skif and Richter were also made with AI and finished by hand; the game’s actors were not cloned.",
+    social: "Ambispot on social media", toTop: "Back to top"
+  }
+};

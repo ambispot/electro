@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="uk" class="nojs">
+<head>
+<meta charset="utf-8">
+<title>Журнал розробника</title>
+<meta name="claude:search" content="Developer journal of a fan mod for S.T.A.L.K.E.R. 2 that adds an electric guitar and a tube amp next to the acoustic. It shows the models, the hand animations, the physical cable, the sound with and without the amp, playing single strings on keys 1 to 6, tuning the guitar to a real song with a keyboard that lights up as the riff plays, and eating while seated. Ukrainian and English.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="«Електра» / Electro: електрогітара, комбік і провід для S.T.A.L.K.E.R. 2. An electric guitar, an amp and a cable. Developer journal by Ambispot.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Електра / Electro: electric guitar for S.T.A.L.K.E.R. 2">
+<meta property="og:description" content="Журнал розробки мода. Developer journal: models, sound, controls and every version.">
+<meta property="og:image" content="https://ambispot.github.io/electro/media/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0a0b07">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Rubik:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/site.css">
+<script>document.documentElement.className = 'js';</script>
+</head>
+<body>
+<!-- Каркас узято з шаблону Godlike (шапка, запис блогу з бічною колонкою, рвана рамка), вигляд зроблено за інтерфейсом гри. -->
+
+<header class="nk-navbar" id="top">
+  <a class="nk-nav-logo" href="#top"><img data-logo alt=""></a>
+  <div class="nk-nav-right">
+    <div class="lang" role="group" data-aria="langAria">
+      <button type="button" class="keycap" data-lang="uk" lang="uk" aria-label="Українська">UA</button>
+      <button type="button" class="keycap" data-lang="en" lang="en" aria-label="English">EN</button>
+    </div>
+    <a class="yt-mini" data-yt="header" target="_blank" rel="noopener" aria-label="YouTube, @ambi-spot"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f03" d="M23 12s0-3.6-.46-5.3a2.8 2.8 0 0 0-2-2C18.9 4.2 12 4.2 12 4.2s-6.9 0-8.6.5a2.8 2.8 0 0 0-2 2C1 8.4 1 12 1 12s0 3.6.46 5.3a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.9 0 8.6-.5a2.8 2.8 0 0 0 2-2C23 15.6 23 12 23 12z"/><path fill="#fff" d="M9.75 15.5v-7l6 3.5z"/></svg><span>YouTube</span></a>
+    <button type="button" class="menu-open" id="menuOpen" data-aria="navAria" aria-haspopup="dialog"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<main class="nk-main">
+
+  <section class="hero" id="hero">
+    <h1><img data-logo alt=""></h1>
+    <p class="hero-sub" data-t="heroSub"></p>
+    <div class="promo" id="promo">
+      <img class="promo-poster" id="promoPoster" alt="" width="1920" height="1080">
+      <i class="corner tl"></i><i class="corner tr"></i><i class="corner bl"></i><i class="corner br"></i>
+      <button type="button" class="promo-play" id="promoPlay" disabled>
+        <span class="promo-key" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg></span>
+        <span class="promo-text"><b data-t="promoTitle"></b><small id="promoNote"></small></span>
+      </button>
+    </div>
+    <div class="gets">
+      <a class="get get-pay" data-get="PAYPAL" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.607 4.653H8.941L6.645 19.251H1.82L4.862 0h7.995c3.754 0 6.375 2.294 6.473 5.513-.648-.478-2.105-.86-3.722-.86m6.57 5.546c0 3.41-3.01 6.853-6.958 6.853h-2.493L11.595 24H6.74l1.845-11.538h3.592c4.208 0 7.346-3.634 7.153-6.949a5.24 5.24 0 0 1 2.848 4.686M9.653 5.546h6.408c.907 0 1.942.222 2.363.541-.195 2.741-2.655 5.483-6.441 5.483H8.714Z"/></svg><span><b data-t="get_pay"></b><small>PayPal</small></span></a>
+      <a class="get get-main" data-get="NEXUS" target="_blank" rel="noopener" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M17.376 0c-.993 0-2.18.686-2.907 1.182-1.676-.36-4.036-.545-6.787.635-1.365-.513-2.425-.562-3.32-.488a2.16 2.16 0 0 0-1.27.429c-.33.22-2.788 2.69-3.069 4.652C-.15 7.508.68 8.932 1.218 9.718c-.44 1.76-.2 4.572.517 6.188-.353 1.041-.713 2.089-.664 3.205.01.584.061 1.188.398 1.684C1.72 21.19 4.528 24 6.545 24c.957 0 1.93-.428 3.07-1.24 2.16.383 4.402.348 6.448-.532 2.573 1.001 4.224.625 4.84.162.587-.457 2.826-2.915 3.07-4.622.1-.672-.023-1.638-1.226-3.397a10.983 10.983 0 0 0-.501-6.455c.396-1.069.673-2.188.59-3.337-.015-.68-.221-1.167-.487-1.507-.209-.335-2.415-2.39-4.028-2.91A3.105 3.105 0 0 0 17.376 0m-.03 2.082c.65.015 2.155 1.093 3.01 1.906l.355.34c-.959-.163-2.125.428-3.26 1.55a10.28 10.28 0 0 0-1.358 1.595c-.28.384-.517.768-.753 1.285l1.18.635-3.895 1.477-1.122-4.18 1.033.547c1.358-3.102 2.524-3.973 3.232-4.416h.015a5.12 5.12 0 0 1 1.49-.724zM12 3.065a8.932 8.932 0 0 1 2.22.279 7.67 7.67 0 0 0-.42.488 8.403 8.403 0 0 0-1.8-.196 8.336 8.336 0 0 0-5.897 2.432 7.86 7.86 0 0 1-.37-.433A8.905 8.905 0 0 1 12 3.065m-7.076.305c.71-.002 1.309.127 2.2.466a9.526 9.526 0 0 0-1.713 1.337c-.327-.542-.624-1.156-.488-1.803m-.606.042c-.162.96.428 2.126 1.55 3.264.457.487 1.003.945 1.594 1.358.383.281.767.517 1.283.754l.62-1.182 1.49 3.914-4.176 1.122.546-1.033c-3.099-1.36-3.969-2.526-4.412-3.235v-.015a5.144 5.144 0 0 1-.723-1.491l-.015-.074c.015-.65 1.092-2.156 1.904-3.013Zm16.035 1.483a1.259 1.259 0 0 1 .26.015l.14.023a5.05 5.05 0 0 1-.13 1.137v.015c-.1.383-.228.765-.377 1.148a9.526 9.526 0 0 0-1.346-1.776c.547-.357 1.051-.546 1.453-.562M18.43 5.8a8.903 8.903 0 0 1 2.506 6.2 8.937 8.937 0 0 1-.27 2.183 7.658 7.658 0 0 0-.488-.425A8.407 8.407 0 0 0 20.364 12 8.334 8.334 0 0 0 18 6.173a7.904 7.904 0 0 1 .429-.373M3.315 9.905c.157.148.319.29.488.425A8.417 8.417 0 0 0 3.636 12c0 2.248.887 4.286 2.327 5.788a8.11 8.11 0 0 1-.426.376A8.902 8.902 0 0 1 3.065 12a8.937 8.937 0 0 1 .25-2.095m13.988 1.541-.546 1.034c3.098 1.359 3.969 2.526 4.412 3.235v.014c.34.488.575.99.723 1.492l.014.074c-.014.65-1.092 2.156-1.903 3.013l-.34.354c.163-.96-.427-2.127-1.549-3.264a10.298 10.298 0 0 0-1.594-1.359 7.008 7.008 0 0 0-1.283-.753l-.605 1.152-1.505-3.87zm-6.006 1.684 1.121 4.18-1.033-.547c-1.357 3.102-2.523 3.973-3.231 4.416h-.015c-.487.34-.989.576-1.49.724l-.074.015c-.65-.015-2.154-1.093-3.01-1.906l-.354-.34c.959.163 2.124-.428 3.26-1.55.488-.458.945-1.004 1.358-1.595.28-.384.517-.768.753-1.285l-1.166-.635ZM3.72 16.663A9.526 9.526 0 0 0 5.086 18.5c-.697.47-1.33.665-1.777.59l-.138-.024c0-.367.038-.748.128-1.137v-.015c.11-.417.254-.835.42-1.252m14.131 1.314c.129.14.253.283.372.43A8.904 8.904 0 0 1 12 20.936a8.932 8.932 0 0 1-2.282-.296 7.757 7.757 0 0 0 .417-.487 8.335 8.335 0 0 0 7.716-2.175m.696.889c.43.666.607 1.267.534 1.698l-.023.138a5.034 5.034 0 0 1-1.136-.128h-.014a10.718 10.718 0 0 1-1.114-.366 9.526 9.526 0 0 0 1.753-1.342"/></svg><span><b data-t="get_mod"></b><small data-t="get_mod_s"></small></span></a>
+      <a class="get get-bmc" data-get="COFFEE" target="_blank" rel="noopener" hidden><svg class="can" viewBox="0 0 26 44" aria-hidden="true"><path fill="#1a1a15" d="M6 1h14l3 5v32l-3 5H6l-3-5V6z"/><path fill="#fd0" d="M5 8h16v28H5z"/><path fill="#cfccbd" d="M7 3h12l1.500 3h-17zM5.500 38h15L19 41H7z"/><g fill="#1a1a15" transform="translate(13 22)"><circle r="1.500"/><path d="M-1.250 -2.165A2.500 2.500 0 0 1 1.250 -2.165L3.500 -6.062A7 7 0 0 0 -3.500 -6.062z"/><path transform="rotate(120)" d="M-1.250 -2.165A2.500 2.500 0 0 1 1.250 -2.165L3.500 -6.062A7 7 0 0 0 -3.500 -6.062z"/><path transform="rotate(240)" d="M-1.250 -2.165A2.500 2.500 0 0 1 1.250 -2.165L3.500 -6.062A7 7 0 0 0 -3.500 -6.062z"/></g></svg><span><b data-t="get_bmc"></b><small>Buy Me a Coffee</small></span></a>
+    </div>
+  </section>
+
+  <div class="film" id="film">
+    <video id="heroLoop" src="media/clips/hero.mp4" poster="media/shots/amp-zone.webp" muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video>
+    <canvas class="ash" id="heroAsh" aria-hidden="true"></canvas>
+    <a class="act" href="#add"><kbd class="keycap" aria-hidden="true">F</kbd><span data-t="heroRead"></span></a>
+    <div class="torn torn-top" aria-hidden="true"></div><div class="torn torn-bottom" aria-hidden="true"></div>
+  </div>
+
+  <div class="nk-container">
+    <aside class="nk-sidebar">
+      <nav class="nk-widget" id="sideNav" data-aria="navAria">
+        <span class="strip" aria-hidden="true"></span>
+        <ul></ul>
+      </nav>
+    </aside>
+
+    <article class="nk-blog-post nk-blog-post-single">
+
+      <section class="post" id="add" data-nav="n_add">
+        <h2 class="nk-post-title" data-t="add_h"></h2>
+        <div class="nk-post-text">
+          <p class="lead" data-h="add_1"></p>
+          <p data-t="add_2"></p>
+        </div>
+        <figure class="shot wide"><button type="button" class="zoom"><img src="media/render/pair.webp" width="3840" height="2160" alt="" data-alt="add_cap"></button><figcaption data-t="add_cap"></figcaption></figure>
+        <div class="duo">
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/acoustic.webp" width="3840" height="2160" alt="" data-alt="sh7"></button><figcaption data-t="sh7"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/playing.webp" width="3840" height="2160" alt="" data-alt="sh4"></button><figcaption data-t="sh4"></figcaption></figure>
+        </div>
+      </section>
+
+      <section class="post" id="bag" data-nav="n_bag">
+        <h2 class="nk-post-title" data-t="bag_h"></h2>
+        <div class="nk-post-text"><p data-t="bag_1"></p></div>
+
+        <div class="bag">
+          <div class="pda bag-grid">
+            <h3 class="pda-title" data-t="bag_inv"></h3>
+            <div class="cells" id="cells">
+              <button type="button" class="item" data-item="ac" style="grid-area:1/1/3/6"><img src="media/icons/acoustic.webp" width="648" height="258" alt=""></button>
+              <button type="button" class="item" data-item="am" style="grid-area:1/6/3/8"><img src="media/icons/amp.webp" width="1024" height="1024" alt=""></button>
+              <button type="button" class="item" data-item="el" style="grid-area:3/1/5/6"><img src="media/icons/electric.webp" width="648" height="258" alt=""></button>
+            </div>
+            <div class="pda-foot" aria-hidden="true"><span class="coupons">93320 <i class="coup"></i></span><span class="load"><i></i></span></div>
+          </div>
+          <div class="pda tip" id="tip" aria-live="polite">
+            <h3 class="pda-title"></h3>
+            <div class="tip-row"><span class="tip-kg"></span><span class="tip-price"></span></div>
+            <p></p>
+          </div>
+        </div>
+
+        <div class="nk-post-text"><p data-t="bag_2"></p></div>
+      </section>
+
+      <section class="post" id="models" data-nav="n_models">
+        <h2 class="nk-post-title" data-t="models_h"></h2>
+        <div class="nk-post-text"><p data-t="models_1"></p><p data-t="models_2"></p></div>
+
+        <div class="stages" data-stages="gtr" data-tris="10709"></div>
+        <div class="stages" data-stages="amp" data-tris="8371"></div>
+
+        <div class="nk-post-text"><p data-t="models_3"></p></div>
+        <div class="turns">
+          <figure class="turn"><canvas data-turn="guitar" data-w="361" data-h="960" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="47" aria-valuenow="0"></canvas><figcaption data-t="m_gtr"></figcaption></figure>
+          <figure class="turn turn-amp"><canvas data-turn="amp" data-w="790" data-h="715" tabindex="0" role="slider" aria-valuemin="0" aria-valuemax="47" aria-valuenow="0"></canvas><figcaption data-t="m_amp"></figcaption></figure>
+        </div>
+
+        <h3 class="sub" data-t="models_g"></h3>
+        <div class="nk-gallery">
+          <figure class="shot g2"><button type="button" class="zoom"><img loading="lazy" src="media/render/ampclose.webp" width="2880" height="1800" alt="" data-alt="d_ampclose"></button><figcaption data-t="d_ampclose"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/render/gtrbody.webp" width="2880" height="1800" alt="" data-alt="d_gtrbody"></button><figcaption data-t="d_gtrbody"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/render/ampside.webp" width="2880" height="1800" alt="" data-alt="d_ampside"></button><figcaption data-t="d_ampside"></figcaption></figure>
+          <figure class="shot g2"><button type="button" class="zoom"><img loading="lazy" src="media/render/ampback.webp" width="2880" height="1800" alt="" data-alt="d_ampback"></button><figcaption data-t="d_ampback"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/render/gtrhead.webp" width="2880" height="1800" alt="" data-alt="d_gtrhead"></button><figcaption data-t="d_gtrhead"></figcaption></figure>
+          <figure class="shot g2"><button type="button" class="zoom"><img loading="lazy" src="media/render/gtrback.webp" width="2880" height="1800" alt="" data-alt="d_gtrback"></button><figcaption data-t="d_gtrback"></figcaption></figure>
+        </div>
+      </section>
+
+      <section class="post" id="hands" data-nav="n_hands">
+        <h2 class="nk-post-title" data-t="hands_h"></h2>
+        <div class="nk-post-text"><p data-t="hands_1"></p><p data-t="hands_2"></p></div>
+        <div class="clip" data-clip="guitar"></div>
+        <div class="clip" data-clip="amp"></div>
+        <div class="clip" data-clip="put"></div>
+        <div class="nk-post-text"><p data-t="hands_3"></p></div>
+      </section>
+
+      <section class="post" id="cord" data-nav="n_cord">
+        <h2 class="nk-post-title" data-t="cord_h"></h2>
+        <div class="nk-post-text"><p data-t="cord_1"></p></div>
+        <div class="clip" data-clip="plug"></div>
+        <figure class="shot wide"><button type="button" class="zoom"><img loading="lazy" src="media/render/jack.webp" width="2880" height="1800" alt="" data-alt="d_jack"></button><figcaption data-t="d_jack"></figcaption></figure>
+        <div class="nk-post-text"><p data-t="cord_3"></p></div>
+      </section>
+    </article>
+
+  <figure class="bleed" id="bleed">
+    <div class="bleed-pic">
+      <img loading="lazy" src="media/shots/emission-calm.webp" width="3840" height="2160" alt="" data-alt="bleed1">
+      <img loading="lazy" class="bolt" src="media/shots/emission.webp" width="3840" height="2160" alt="" aria-hidden="true">
+      <img loading="lazy" class="flash" src="media/shots/emission-flash.webp" width="3840" height="2160" alt="" aria-hidden="true">
+    </div>
+    <div class="torn torn-top" aria-hidden="true"></div><div class="torn torn-bottom" aria-hidden="true"></div>
+    <figcaption data-t="bleed1"></figcaption>
+  </figure>
+
+    <article class="nk-blog-post nk-blog-post-single">
+
+      <section class="post" id="sound" data-nav="n_sound">
+        <h2 class="nk-post-title" data-t="sound_h"></h2>
+        <div class="nk-post-text"><p data-t="sound_1"></p></div>
+
+        <div class="pda player" id="player">
+          <div class="switch" role="group">
+            <button type="button" data-amp="0" data-t="s_bare"></button>
+            <button type="button" data-amp="1" data-t="s_amp"></button>
+          </div>
+          <canvas class="wave" id="wave" aria-hidden="true"></canvas>
+          <div class="player-bar">
+            <button type="button" class="act" id="playBtn"><kbd class="keycap" aria-hidden="true"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M7 4.5v15l12-7.5z" fill="currentColor"/></svg></kbd><span></span></button>
+          </div>
+        </div>
+        <div class="nk-post-text"><p data-t="sound_2"></p></div>
+
+        <h3 class="sub" data-t="str_h"></h3>
+        <div class="nk-post-text"><p data-t="str_1"></p><p data-t="str_vib"></p><p data-t="str_2"></p></div>
+        <div class="pda board6" id="board6">
+          <div class="wheel" id="wheel" role="radiogroup" data-aria="str_wheel"></div>
+          <div class="strings" id="strings"><canvas aria-hidden="true"></canvas></div>
+        </div>
+      </section>
+
+      <section class="post" id="tune" data-nav="n_tune">
+        <h2 class="nk-post-title" data-t="tune_h"></h2>
+        <div class="nk-post-text"><p class="lead" data-t="tune_1"></p><p data-h="tune_2"></p></div>
+        <div class="clip" data-clip="tune"></div>
+
+        <h3 class="sub" data-t="song_h"></h3>
+        <div class="nk-post-text"><p data-h="song_1"></p></div>
+        <div class="pda song" id="song">
+          <div class="song-top"><p><span data-t="song_tune"></span><b id="songTune">0</b></p><p><span data-t="song_chord"></span><b id="songChord">–</b></p></div>
+          <div class="kb" id="kb" role="img" data-aria="song_aria"></div>
+          <div class="player-bar">
+            <button type="button" class="act" id="songBtn"><kbd class="keycap" aria-hidden="true"></kbd><span></span></button>
+            <div class="clip-line" id="songLine"><i></i></div>
+          </div>
+        </div>
+        <p class="fine" data-t="song_by"></p>
+      </section>
+    </article>
+
+  <a class="yt" data-yt="tune" target="_blank" rel="noopener">
+    <span class="yt-in">
+      <span class="yt-text"><b data-t="yt_h"></b><span data-t="yt_p"></span></span>
+      <span class="yt-go"><span class="yt-face"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f03" d="M23 12s0-3.6-.46-5.3a2.8 2.8 0 0 0-2-2C18.9 4.2 12 4.2 12 4.2s-6.9 0-8.6.5a2.8 2.8 0 0 0-2 2C1 8.4 1 12 1 12s0 3.6.46 5.3a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.9 0 8.6-.5a2.8 2.8 0 0 0 2-2C23 15.6 23 12 23 12z"/><path fill="#fff" d="M9.75 15.5v-7l6 3.5z"/></svg><span class="yt-name"><b data-t="yt_go"></b><i>@ambi-spot</i></span></span></span>
+    </span>
+  </a>
+
+    <article class="nk-blog-post nk-blog-post-single">
+
+      <section class="post" id="fire" data-nav="n_fire">
+        <h2 class="nk-post-title" data-t="fire_h"></h2>
+        <figure class="shot wide"><video class="loop" src="media/clips/fire.mp4" poster="media/shots/fire.webp" width="1920" height="1080" muted loop playsinline preload="none" data-label="fire_cap"></video><figcaption data-t="fire_cap"></figcaption></figure>
+        <div class="nk-post-text"><p data-t="fire_1"></p></div>
+        <div class="quick" aria-hidden="true">
+          <span class="slot"><img src="media/icons/bread.webp" width="123" height="123" alt=""></span><kbd class="keycap">Q</kbd><span class="slot tall"><img src="media/icons/water.webp" width="123" height="253" alt=""></span>
+          <span class="gap"></span>
+          <span class="slot"><img src="media/icons/can.webp" width="123" height="123" alt=""></span><kbd class="keycap">E</kbd><span class="slot tall"><img src="media/icons/vodka.webp" width="123" height="253" alt=""></span>
+        </div>
+        <div class="nk-post-text"><p data-t="fire_2"></p></div>
+      </section>
+
+      <section class="post" id="keys" data-nav="n_keys">
+        <h2 class="nk-post-title" data-t="keys_h"></h2>
+        <div class="keys">
+          <div class="pda"><h3 class="pda-title" data-t="k_guitar"></h3><dl>
+            <div><dt><kbd class="keycap">G</kbd></dt><dd data-t="k_g"></dd></div>
+            <div><dt><kbd class="keycap w">Tab</kbd><kbd class="keycap">X</kbd></dt><dd data-t="k_x"></dd></div>
+            <div><dt><kbd class="keycap w" data-t="lmb"></kbd><kbd class="keycap w" data-t="rmb"></kbd></dt><dd data-t="k_mouse"></dd></div>
+            <div><dt><kbd class="keycap w" data-t="k_move"></kbd><i data-t="k_or"></i><span><kbd class="keycap">F1</kbd><i>–</i><kbd class="keycap">F6</kbd></span></dt><dd data-t="k_f"></dd></div>
+            <div><dt><kbd class="keycap">1</kbd><i>–</i><kbd class="keycap">6</kbd></dt><dd data-t="k_s"></dd></div>
+            <div><dt><kbd class="keycap">−</kbd><kbd class="keycap">=</kbd><kbd class="keycap">0</kbd></dt><dd data-t="k_tune"></dd></div>
+            <div><dt><kbd class="keycap">T</kbd></dt><dd data-t="k_t"></dd></div>
+            <div><dt><kbd class="keycap w">PgUp</kbd><kbd class="keycap w">PgDn</kbd></dt><dd data-t="k_v"></dd></div>
+          </dl></div>
+          <div class="keys-col">
+            <div class="pda"><h3 class="pda-title" data-t="k_amp"></h3><dl>
+              <div><dt><kbd class="keycap w" data-t="k_use_k"></kbd></dt><dd data-t="k_use"></dd></div>
+            </dl></div>
+            <div class="pda"><h3 class="pda-title" data-t="k_look"></h3><dl>
+              <div><dt><kbd class="keycap">W</kbd><kbd class="keycap">A</kbd><kbd class="keycap">S</kbd><kbd class="keycap">D</kbd></dt><dd data-t="k_w"></dd></div>
+              <div><dt><kbd class="keycap">R</kbd></dt><dd data-t="k_r"></dd></div>
+              <div><dt><kbd class="keycap">F</kbd></dt><dd data-t="k_ff"></dd></div>
+            </dl></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="post" id="log" data-nav="n_log">
+        <h2 class="nk-post-title" data-t="log_h"></h2>
+        <div class="nk-post-text"><p data-t="log_1"></p></div>
+        <div class="pda"><ol class="log" id="logList" reversed></ol></div>
+      </section>
+
+      <section class="post" id="shots" data-nav="n_shots">
+        <h2 class="nk-post-title" data-t="shots_h"></h2>
+        <div class="reel" id="reel">
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/amp-zone.webp" width="3840" height="2160" alt="" data-alt="sh1"></button><figcaption data-t="sh1"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/guitar-waits.webp" width="3840" height="2160" alt="" data-alt="sh2"></button><figcaption data-t="sh2"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/guitar-look.webp" width="3840" height="2160" alt="" data-alt="sh3"></button><figcaption data-t="sh3"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/amp-hands.webp" width="3840" height="2160" alt="" data-alt="sh6"></button><figcaption data-t="sh6"></figcaption></figure>
+          <figure class="shot"><button type="button" class="zoom"><img loading="lazy" src="media/shots/plug-close.webp" width="3840" height="2160" alt="" data-alt="sh5"></button><figcaption data-t="sh5"></figcaption></figure>
+        </div>      </section>
+    </article>
+
+  <a class="yt" data-yt="end" target="_blank" rel="noopener">
+    <span class="yt-in">
+      <span class="yt-text"><b data-t="yt2_h"></b><span data-t="yt2_p"></span></span>
+      <span class="yt-go"><span class="yt-face"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#f03" d="M23 12s0-3.6-.46-5.3a2.8 2.8 0 0 0-2-2C18.9 4.2 12 4.2 12 4.2s-6.9 0-8.6.5a2.8 2.8 0 0 0-2 2C1 8.4 1 12 1 12s0 3.6.46 5.3a2.8 2.8 0 0 0 2 2c1.7.5 8.5.5 8.5.5s6.9 0 8.6-.5a2.8 2.8 0 0 0 2-2C23 15.6 23 12 23 12z"/><path fill="#fff" d="M9.75 15.5v-7l6 3.5z"/></svg><span class="yt-name"><b data-t="yt_go"></b><i>@ambi-spot</i></span></span></span>
+    </span>
+  </a>
+  </div>
+</main>
+
+<footer class="nk-footer">
+  <p class="foot-name"><img data-logo alt=""></p>
+  <p data-t="foot_1"></p>
+  <p data-t="foot_2"></p>
+  <p data-t="foot_3"></p>
+  <ul class="social" id="social"></ul>
+  <a class="act small" href="#top"><kbd class="keycap" aria-hidden="true">↑</kbd><span data-t="toTop"></span></a>
+</footer>
+
+<dialog class="pause" id="menu" data-aria="navAria"><button type="button" class="act small pause-close"><kbd class="keycap w" aria-hidden="true">Esc</kbd><span data-t="promoClose"></span></button><ul></ul></dialog>
+<dialog class="box" id="box"><figure><div class="box-pic"><img alt=""></div><figcaption></figcaption></figure>
+  <div class="box-bar"><button type="button" class="act small" data-go="-1"><kbd class="keycap" aria-hidden="true">←</kbd><span class="vh" data-t="w_prev"></span></button><button type="button" class="act small" data-go="1"><kbd class="keycap" aria-hidden="true">→</kbd><span class="vh" data-t="w_next"></span></button><button type="button" class="act small" data-go="0"><kbd class="keycap w" aria-hidden="true">Esc</kbd><span data-t="promoClose"></span></button></div></dialog>
+
+<script src="js/config.js"></script>
+<script src="js/texts.js"></script>
+<script src="js/peaks.js"></script>
+<script src="js/song.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
