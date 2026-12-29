@@ -79,4 +79,4 @@ Guitar samples: FreePats, FSBS Electric Guitar (CC0).
 UE4SS by Narknon and contributors (MIT).
 Unofficial fan mod. S.T.A.L.K.E.R. 2 belongs to GSC Game World.
 
-[center][url=https://www.youtube.com/@ambi-spot]YouTube[/url] | [url=https://ambispot.github.io/electro/?lang=en]Development journal[/url] | [url=https://github.com/ambispot/electro]GitHub[/url] | [url=https://www.reddit.com/user/ambispot/]Reddit[/url][/center]
+[center][url=https://www.youtube.com/@ambi-spot]YouTube[/url] | [url=https://ambispot.github.io/electro/?lang=en]Development journal[/url] | [url=https://www.reddit.com/user/ambispot/]Reddit[/url][/center]
