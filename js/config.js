@@ -14,7 +14,8 @@ window.JOURNAL = {
 
   // Кнопки під відео. Поки адреса порожня, кнопки немає.
   NEXUS: "https://www.nexusmods.com/stalker2heartofchornobyl/mods/3667",
-  PAYPAL: "https://www.paypal.com/donate/?business=EK34WVWR3N4F4&no_recurring=0&item_name=Electro%20mod&currency_code=EUR",
+  // PayPal: після підтвердження особи в PayPal вставте сюди https://www.paypal.com/donate/?business=EK34WVWR3N4F4&no_recurring=0&item_name=Electro%20mod&currency_code=EUR
+  PAYPAL: "",
   COFFEE: "https://www.buymeacoffee.com/alexkukharyk",
 
   // Канал і соцмережі. До посилання на YouTube сторінка сама дописує мітки utm_…: з якої саме кнопки прийшли
