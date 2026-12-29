@@ -21,12 +21,12 @@ Electro puts an electric guitar into S.T.A.L.K.E.R. 2, next to the acoustic you'
 [*]A short scene with Richter on his crane, after his story part
 [/list]
 
-[center][url=https://ambispot.github.io/electro/?lang=en][img]https://ambispot.github.io/electro/nexus/journal.gif[/img][/url]
+[center][url=https://ambispot.github.io/electro/?lang=en][img]https://ambispot.github.io/electro/nexus/journal-2.gif[/img][/url]
 [url=https://ambispot.github.io/electro/?lang=en]Turn the models, pluck the strings, compare the sound with and without the amp[/url][/center]
 
 [img]https://ambispot.github.io/electro/nexus/t-controls.png[/img]
 
-[center][img]https://ambispot.github.io/electro/nexus/keyboard.jpg[/img][/center]
+[center][img]https://ambispot.github.io/electro/nexus/keyboard-2.jpg[/img][/center]
 [list]
 [*][color=#e6a33e][b]G[/b][/color] take out or put away the guitar
 [*][color=#e6a33e][b]Tab + X[/b][/color] acoustic or electric
@@ -65,18 +65,18 @@ Install by hand. Vortex has not been tested with this mod.
 [/list]
 
 [img]https://ambispot.github.io/electro/nexus/t-made.png[/img]
-The guitar, the amp and the hand animations were built in Blender. Open the Images tab and drag the slider: the same moment in Blender and in the game. The whole story, version by version, is in the [url=https://ambispot.github.io/electro/?lang=en]developer journal[/url].
+The guitar, the amp and the hand animations were built in Blender. Open the Images tab and drag the slider: the same moment in Blender and in the game. The whole story, version by version, is in the [url=https://ambispot.github.io/electro/?lang=en]development journal[/url].
 
-[center][img]https://ambispot.github.io/electro/nexus/stages.png[/img][/center]
+[center][img]https://ambispot.github.io/electro/nexus/stages-2.png[/img][/center]
 
 [img]https://ambispot.github.io/electro/nexus/t-ua.png[/img]
 «Електра» додає електрогітару, комбік і провід, який ви підключаєте самі. Акустика з гри лишається. Це бета для Steam, збірка 27465765. Репліки поки що лише українською. Керування і встановлення описані в README всередині архіву.
 
-[url=https://youtu.be/pR5LloawB3U]Промовідео українською[/url] | [url=https://ambispot.github.io/electro/?lang=uk]Інтерактивний журнал розробника[/url]
+[url=https://youtu.be/pR5LloawB3U]Промовідео українською[/url] | [url=https://ambispot.github.io/electro/?lang=uk]Інтерактивний журнал розробки[/url]
 
 [img]https://ambispot.github.io/electro/nexus/t-credits.png[/img]
 Guitar samples: FreePats, FSBS Electric Guitar (CC0).
 UE4SS by Narknon and contributors (MIT).
 Unofficial fan mod. S.T.A.L.K.E.R. 2 belongs to GSC Game World.
 
-[center][url=https://www.youtube.com/@ambi-spot]YouTube[/url] | [url=https://ambispot.github.io/electro/?lang=en]Developer journal[/url] | [url=https://www.reddit.com/user/ambispot/]Reddit[/url][/center]
+[center][url=https://www.youtube.com/@ambi-spot]YouTube[/url] | [url=https://ambispot.github.io/electro/?lang=en]Development journal[/url] | [url=https://github.com/ambispot/electro]GitHub[/url] | [url=https://www.reddit.com/user/ambispot/]Reddit[/url][/center]
