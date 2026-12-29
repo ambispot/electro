@@ -1,0 +1,82 @@
+[center][size=5]You already know the acoustic. This one needs an amp.[/size][/center]
+
+Electro puts an electric guitar into S.T.A.L.K.E.R. 2, next to the acoustic you've been carrying since the start. You bring an amp in your backpack, put it down, plug the cable in and play.
+
+[center][youtube]DRUawF7VzsU[/youtube][/center]
+
+[color=#e6a33e][b]This is a beta.[/b][/color] It works on my PC with the Steam version, build 27465765. I haven't been able to test other setups, so please back up your saves.
+
+[center][img]https://ambispot.github.io/electro/nexus/gear.png[/img][/center]
+
+[img]https://ambispot.github.io/electro/nexus/t-whats.png[/img]
+[list]
+[*]Electric guitar with its own model and hand animations
+[*]Amp as an item: buy it, carry it, place it, pick it up again
+[*]A cable that hangs and moves, up to 8 metres long
+[*]Chords with the mouse or F1-F6, a second set with Tab
+[*]Single strings on 1-6, hold a key for vibrato
+[*]Three tones, volume, tuning from -6 to +6 semitones
+[*]Smooth camera while you play
+[*]Without the amp nearby you only hear bare strings
+[*]A short scene with Richter on his crane, after his story part
+[/list]
+
+[center][url=https://ambispot.github.io/electro/?lang=en][img]https://ambispot.github.io/electro/nexus/journal.gif[/img][/url]
+[url=https://ambispot.github.io/electro/?lang=en]Turn the models, pluck the strings, compare the sound with and without the amp[/url][/center]
+
+[img]https://ambispot.github.io/electro/nexus/t-controls.png[/img]
+
+[center][img]https://ambispot.github.io/electro/nexus/keyboard.jpg[/img][/center]
+[list]
+[*][color=#e6a33e][b]G[/b][/color] take out or put away the guitar
+[*][color=#e6a33e][b]Tab + X[/b][/color] acoustic or electric
+[*][color=#e6a33e][b]Mouse[/b][/color] strum and pick a chord
+[*][color=#e6a33e][b]F1-F6[/b][/color] chords, with [color=#e6a33e][b]Tab[/b][/color] the second set
+[*][color=#e6a33e][b]1-6[/b][/color] single strings
+[*][color=#e6a33e][b]T[/b][/color] tone, [color=#e6a33e][b]PgUp / PgDn[/b][/color] volume
+[*][color=#e6a33e][b]- / = / 0[/b][/color] tuning down, up, back to normal
+[*][color=#e6a33e][b]W A S D[/b][/color] look around, [color=#e6a33e][b]R[/b][/color] horizon, [color=#e6a33e][b]F[/b][/color] strings
+[/list]
+Most keys can be changed in settings.lua.
+
+[img]https://ambispot.github.io/electro/nexus/t-where.png[/img]
+The amp is sold by [b]Sidorovich, Komissarov, Junker and Bolshak[/b]. Richter gives you his for free: go up to him on the crane after his story scene and have the game's guitar in your backpack.
+
+[img]https://ambispot.github.io/electro/nexus/t-install.png[/img]
+[list=1]
+[*]Close the game and copy your saves from %LOCALAPPDATA%\Stalker2\Saved\STEAM\SaveGames
+[*]Download both files: [b]Electro[/b] and [b]UE4SS 4.0.0 for Electro[/b]
+[*]Unpack both into the game folder so that Stalker2 merges with Stalker2
+[*]Start the game
+[/list]
+Install by hand. Vortex has not been tested with this mod.
+
+[b]Already have UE4SS?[/b] Keep your Mods\mods.txt and copy only the UE4SS_Signatures folder from the second file.
+
+[b]To remove:[/b] sell or drop the amp and the mod's guitars, save, then delete Content\Paks\~mods\AmbispotGuitar* and Binaries\Win64\ue4ss\Mods\AmbispotGuitar
+
+[img]https://ambispot.github.io/electro/nexus/t-limits.png[/img]
+[list]
+[*]Voice lines are in Ukrainian. English is planned
+[*]Item names exist in English, Ukrainian and Russian
+[*]Conflicts with mods that replace the game's text files (Game.locres)
+[*]After a game update wait for a new version of the mod
+[*]Game Pass is untested, consoles are not supported
+[/list]
+
+[img]https://ambispot.github.io/electro/nexus/t-made.png[/img]
+The guitar, the amp and the hand animations were built in Blender. Open the Images tab and drag the slider: the same moment in Blender and in the game. The whole story, version by version, is in the [url=https://ambispot.github.io/electro/?lang=en]developer journal[/url].
+
+[center][img]https://ambispot.github.io/electro/nexus/stages.png[/img][/center]
+
+[img]https://ambispot.github.io/electro/nexus/t-ua.png[/img]
+«Електра» додає електрогітару, комбік і провід, який ви підключаєте самі. Акустика з гри лишається. Це бета для Steam, збірка 27465765. Репліки поки що лише українською. Керування і встановлення описані в README всередині архіву.
+
+[url=https://youtu.be/pR5LloawB3U]Промовідео українською[/url] | [url=https://ambispot.github.io/electro/?lang=uk]Інтерактивний журнал розробника[/url]
+
+[img]https://ambispot.github.io/electro/nexus/t-credits.png[/img]
+Guitar samples: FreePats, FSBS Electric Guitar (CC0).
+UE4SS by Narknon and contributors (MIT).
+Unofficial fan mod. S.T.A.L.K.E.R. 2 belongs to GSC Game World.
+
+[center][url=https://www.youtube.com/@ambi-spot]YouTube[/url] | [url=https://ambispot.github.io/electro/?lang=en]Developer journal[/url] | [url=https://www.reddit.com/user/ambispot/]Reddit[/url][/center]
