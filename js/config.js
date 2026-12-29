@@ -7,7 +7,7 @@ window.JOURNAL = {
   // Поки порожньо в обох мовах, у шапці стоїть заглушка. Якщо заповнена одна мова, інша показує те саме відео.
   PROMO_VIDEO: { uk: "https://youtu.be/pR5LloawB3U", en: "https://youtu.be/DRUawF7VzsU" },
   // Кадр, який видно до запуску відео.
-  PROMO_POSTER: { uk: "media/shots/promo-uk.webp", en: "media/shots/promo-en.webp" },
+  PROMO_POSTER: { uk: "media/shots/cover-uk.webp", en: "media/shots/cover-en.webp" },
 
   // Логотип для кожної мови: файл, ширина, висота.
   LOGO: { uk: ["media/logo/uk.svg", 1143, 445], en: ["media/logo/en.svg", 921, 427] },
